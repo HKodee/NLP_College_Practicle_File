@@ -14,7 +14,6 @@ def concordance(text, word, width=30):
             print(context)
 
 
-# Sample text
 text = """
 Natural Language Processing helps computers understand human language.
 Language is an essential part of communication. Understanding language is important.
